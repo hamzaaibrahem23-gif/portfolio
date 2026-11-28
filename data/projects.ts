@@ -20,8 +20,40 @@ export type Project = {
   featured?: boolean;
 };
 
-// To add a project: drop a screenshot in public/projects/ and append an object below.
+// To add a project: drop a screenshot in public/projects/ and add an object below.
+// Projects appear in this order; the first featured one gets the large spotlight card.
 export const projects: Project[] = [
+  {
+    slug: "hr-management-system",
+    title: "B2B HR Management System",
+    category: "SaaS · B2B",
+    description:
+      "A comprehensive HR platform integrating human-resource operations, built across both the frontend and backend.",
+    highlights: ["Implemented frontend and backend components of an integrated HR platform"],
+    tech: ["Full-stack", "B2B SaaS"],
+    image: "/projects/hr-management.webp",
+    featured: true,
+  },
+  {
+    slug: "naspro",
+    title: "Naspro.ai — Company Website",
+    category: "Corporate",
+    description: "Company website for the team behind the B2B HR management platform.",
+    tech: ["Next.js"],
+    image: "/projects/naspro.webp",
+    links: [{ label: "Live site", href: "https://naspro.ai" }],
+    featured: true,
+  },
+  {
+    slug: "clickfix",
+    title: "Clickfix — Company Website",
+    category: "Corporate",
+    description: "Company website built with Next.js, with all content managed through Strapi.",
+    tech: ["Next.js", "Strapi"],
+    image: "/projects/clickfix-home.webp",
+    links: [{ label: "Live site", href: "https://clickfix.me" }],
+    featured: true,
+  },
   {
     slug: "niio",
     title: "NIIO — AI Customer Support Platform",
@@ -38,6 +70,39 @@ export const projects: Project[] = [
     featured: true,
   },
   {
+    slug: "wild-and-org",
+    title: "Wild&Org — Headless CMS Web App",
+    category: "Web App",
+    description:
+      "Responsive website with all content dynamically managed through a Strapi headless CMS, built and deployed end to end.",
+    highlights: ["Designed and implemented the Strapi content types", "Next.js frontend consuming the CMS API"],
+    tech: ["Next.js", "Strapi", "Headless CMS"],
+    image: "/projects/wildandorg.webp",
+    links: [{ label: "Live site", href: "https://wildandorg.com" }],
+    featured: true,
+  },
+  {
+    slug: "jaaz",
+    title: "Jaaz.tech — Product Showcase",
+    category: "Product",
+    description: "Dynamic product showcase website designed and developed with a modern React / Next.js frontend.",
+    tech: ["Next.js", "React"],
+    image: "/projects/jaaz-home.webp",
+    links: [{ label: "Live site", href: "https://jaaz.tech" }],
+    featured: true,
+  },
+  {
+    slug: "saudico",
+    title: "Saudico — Construction Company Website",
+    category: "Corporate",
+    description:
+      "Company website for Saudi Constructioneers Ltd, an engineering and construction firm in Saudi Arabia, presenting its projects, expertise, careers and news.",
+    tech: ["Next.js"],
+    image: "/projects/saudico.webp",
+    links: [{ label: "Live site", href: "https://saudico-web.vercel.app" }],
+    featured: true,
+  },
+  {
     slug: "tamleek",
     title: "Tamleek — Partial Real-Estate Ownership",
     category: "Fintech · PropTech",
@@ -47,7 +112,6 @@ export const projects: Project[] = [
     tech: ["Next.js", "E-payments", "CMS"],
     image: "/projects/tamleek-home.webp",
     links: [{ label: "Live site", href: "https://tamleek.maktab.sa" }],
-    featured: true,
   },
   {
     slug: "quick-checkout",
@@ -62,28 +126,6 @@ export const projects: Project[] = [
     ],
     tech: ["Laravel", "JWT", "Sanctum", "Webhooks", "WordPress", "WooCommerce"],
     logo: "/projects/logos/quick-checkout.svg",
-    featured: true,
-  },
-  {
-    slug: "wild-and-org",
-    title: "Wild&Org — Headless CMS Web App",
-    category: "Web App",
-    description:
-      "Responsive website with all content dynamically managed through a Strapi headless CMS, built and deployed end to end.",
-    highlights: ["Designed and implemented the Strapi content types", "Next.js frontend consuming the CMS API"],
-    tech: ["Next.js", "Strapi", "Headless CMS"],
-    image: "/projects/wildandorg.webp",
-    links: [{ label: "Live site", href: "https://wildandorg.com" }],
-    featured: true,
-  },
-  {
-    slug: "hr-management-system",
-    title: "B2B HR Management System",
-    category: "SaaS · B2B",
-    description:
-      "A comprehensive HR platform integrating human-resource operations, built across both the frontend and backend.",
-    highlights: ["Implemented frontend and backend components of an integrated HR platform"],
-    tech: ["Full-stack", "B2B SaaS"],
   },
   {
     slug: "biladmart",
@@ -93,33 +135,6 @@ export const projects: Project[] = [
     tech: ["Laravel", "Bagisto"],
     image: "/projects/biladmart.webp",
     links: [{ label: "Live site", href: "https://biladmart.com" }],
-  },
-  {
-    slug: "clickfix",
-    title: "Clickfix — Company Website",
-    category: "Corporate",
-    description: "Company website built with Next.js, with all content managed through Strapi.",
-    tech: ["Next.js", "Strapi"],
-    image: "/projects/clickfix-home.webp",
-    links: [{ label: "Live site", href: "https://clickfix.me" }],
-  },
-  {
-    slug: "naspro",
-    title: "Naspro.ai — Company Website",
-    category: "Corporate",
-    description: "Company website for the team behind the B2B HR management platform.",
-    tech: ["Next.js"],
-    image: "/projects/naspro.webp",
-    links: [{ label: "Live site", href: "https://naspro.ai" }],
-  },
-  {
-    slug: "jaaz",
-    title: "Jaaz.tech — Product Showcase",
-    category: "Product",
-    description: "Dynamic product showcase website designed and developed with a modern React / Next.js frontend.",
-    tech: ["Next.js", "React"],
-    image: "/projects/jaaz-home.webp",
-    links: [{ label: "Live site", href: "https://jaaz.tech" }],
   },
   {
     slug: "gate-of-arts",

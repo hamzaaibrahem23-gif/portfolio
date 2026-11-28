@@ -17,6 +17,15 @@ export type Certification = {
 // Certificates with an `image` appear in the gallery; the rest are listed under "More credentials".
 export const certifications: Certification[] = [
   {
+    title: "Generative AI: Elevate your Software Development Career",
+    issuer: "IBM",
+    platform: "Coursera",
+    date: "Nov 2026",
+    credentialUrl: "https://coursera.org/verify/TA4Y66M9LBYF",
+    image: "/certificates/generative-ai-software-development.webp",
+    pdf: "/certificates/generative-ai-software-development.pdf",
+  },
+  {
     title: "Application Development using Microservices and Serverless",
     issuer: "IBM",
     platform: "Coursera",
