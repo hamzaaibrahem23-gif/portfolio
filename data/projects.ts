@@ -49,18 +49,24 @@ export const projects: Project[] = [
     highlights: [
       "Built on WooCommerce with Elementor-designed pages",
       "HyperPay e-payment integration at checkout",
-      "Customized catalog importer that loads products from CSV and XLSX files straight into the catalog",
+      "Custom-built catalog importer that loads products from CSV and XLSX files straight into the WooCommerce catalog",
     ],
     tech: ["WordPress", "WooCommerce", "Elementor", "HyperPay", "PHP"],
     image: "/projects/the-plug.webp",
-    status: "Launching soon",
+    links: [{ label: "Staging preview", href: "https://staging.theplug.inc" }],
     featured: true,
   },
   {
     slug: "naspro",
-    title: "Naspro.ai — Company Website",
-    category: "Corporate",
-    description: "Company website presenting the Naspro product and its modules.",
+    title: "Naspro.ai — AI Workplace Platform Website",
+    category: "SaaS · AI",
+    description:
+      "Marketing website for Naspro, an AI-powered workplace platform that brings meeting summaries, task management, recruiting, payroll and team collaboration into one virtual HQ.",
+    highlights: [
+      "Presents each product module (Build, Recruit, Manage, Collaborate) and the HR suite: payroll, time and attendance, performance",
+      "Product showcases for the AI personal agent, the live virtual-office map and team planners",
+      "Multi-step demo request form with free-trial and book-a-demo calls to action",
+    ],
     tech: ["Next.js", "TypeScript", "Tailwind CSS"],
     image: "/projects/naspro.webp",
     links: [{ label: "Live site", href: "https://naspro.ai" }],
@@ -68,9 +74,15 @@ export const projects: Project[] = [
   },
   {
     slug: "clickfix",
-    title: "Clickfix — Company Website",
-    category: "Corporate",
-    description: "Company website built with Next.js, with all content managed through Strapi.",
+    title: "Clickfix — Home Services App Website",
+    category: "Home Services",
+    description:
+      "Website for ClickFix, a mobile app for booking vetted home-repair and maintenance technicians across 20 service categories, for homes and businesses.",
+    highlights: [
+      "All page content managed through a Strapi headless CMS",
+      "Service categories, app screens, customer reviews and FAQ, with App Store and Google Play download links",
+      "Home and business sections explaining booking, live job tracking and pay-after-completion",
+    ],
     tech: ["Next.js", "TypeScript", "Tailwind CSS", "Strapi"],
     image: "/projects/clickfix-home.webp",
     links: [{ label: "Live site", href: "https://clickfix.me" }],
@@ -105,9 +117,15 @@ export const projects: Project[] = [
   },
   {
     slug: "jaaz",
-    title: "Jaaz.tech — Product Showcase",
-    category: "Product",
-    description: "Dynamic product showcase website designed and developed with a modern React / Next.js frontend.",
+    title: "Jaaz.tech — AI Company Website",
+    category: "Corporate · AI",
+    description:
+      "Company website for JAAZ, a Saudi AI startup building products for the GCC market, including the Naspro workplace suite and the Niio AI agent platform.",
+    highlights: [
+      "Product showcase that links to Naspro and Niio",
+      "Founding story, team, investors and company values sections",
+      "2025 product roadmap timeline and a careers section",
+    ],
     tech: ["Next.js", "React"],
     image: "/projects/jaaz-home.webp",
     links: [{ label: "Live site", href: "https://jaaz.tech" }],
@@ -173,9 +191,15 @@ export const projects: Project[] = [
   },
   {
     slug: "masaheen",
-    title: "Masaheen — Survey Engineering Profile",
-    category: "Corporate",
-    description: "Company profile for a survey engineering firm, built with full-stack JavaScript.",
+    title: "Masaheen — Surveying & GIS Services Platform",
+    category: "Engineering Services",
+    description:
+      "Website for Masaheen, a Saudi provider of land surveying, engineering and GIS (geographic information system) services, where clients browse services and projects and request quotes.",
+    highlights: [
+      "Full-stack JavaScript: NestJS back end with a Next.js front end",
+      "Services, projects, surveying equipment and blog sections, with a language switcher",
+      "Quote requests, consultation booking and one-tap WhatsApp and phone contact",
+    ],
     tech: ["NestJS", "Next.js"],
     image: "/projects/masaheen-home.webp",
     links: [{ label: "Live site", href: "https://masaheen.com" }],
