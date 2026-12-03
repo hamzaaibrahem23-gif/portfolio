@@ -22,10 +22,11 @@ export const experience: Experience[] = [
       "Built the back end (Laravel) and front end (Blade, Bootstrap, React) of a B2B HR management system used by ~20 companies; tested its APIs in Postman and supported QA through Swagger",
       "Set up CI/CD with GitHub Actions that auto-deploys every push to the main and staging branches, and shipped in Agile/Scrum sprints tracked in Jira",
       "Configured Ubuntu VPS servers on DigitalOcean with Nginx, Apache and PM2 for the HRMS and the company's Next.js websites",
+      "Built The Plug, a WooCommerce and Elementor store for performance car parts, with HyperPay payments and a customized CSV/XLSX catalog importer (fully functional, awaiting client launch)",
       "Building Quick-Checkout (beta): 20+ Laravel REST API endpoints with JWT / Sanctum, webhooks, Saudi National Address lookup and a companion WooCommerce plugin",
       "Delivered the Naspro.ai, Clickfix, NIIO and Saudico websites with Next.js, TypeScript and Tailwind CSS",
     ],
-    tech: ["Laravel", "React", "Next.js", "TypeScript", "Tailwind CSS", "GitHub Actions", "DigitalOcean", "Nginx", "PM2"],
+    tech: ["Laravel", "React", "Next.js", "TypeScript", "Tailwind CSS", "WooCommerce", "GitHub Actions", "DigitalOcean", "Nginx", "PM2"],
   },
   {
     role: "Front-End Developer",

@@ -41,6 +41,22 @@ export const projects: Project[] = [
     featured: true,
   },
   {
+    slug: "the-plug",
+    title: "The Plug — Performance Car Parts Store",
+    category: "E-commerce",
+    description:
+      "WooCommerce store for premium aftermarket parts for Audi, BMW, Mercedes-Benz, MINI, Porsche and Toyota, where shoppers find parts that fit their exact car by vehicle, VIN or part number.",
+    highlights: [
+      "Built on WooCommerce with Elementor-designed pages",
+      "HyperPay e-payment integration at checkout",
+      "Customized catalog importer that loads products from CSV and XLSX files straight into the catalog",
+    ],
+    tech: ["WordPress", "WooCommerce", "Elementor", "HyperPay", "PHP"],
+    image: "/projects/the-plug.webp",
+    status: "Launching soon",
+    featured: true,
+  },
+  {
     slug: "naspro",
     title: "Naspro.ai — Company Website",
     category: "Corporate",
@@ -95,7 +111,6 @@ export const projects: Project[] = [
     tech: ["Next.js", "React"],
     image: "/projects/jaaz-home.webp",
     links: [{ label: "Live site", href: "https://jaaz.tech" }],
-    featured: true,
   },
   {
     slug: "saudico",
