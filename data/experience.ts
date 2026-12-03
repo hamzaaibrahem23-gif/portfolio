@@ -1,6 +1,8 @@
 export type Experience = {
   role: string;
   company: string;
+  /** Employment type, e.g. "Full-time · Remote". */
+  type?: string;
   /** Display strings, e.g. "Mar 2024". Use "Present" for a current role. */
   start: string;
   end: string;
@@ -13,46 +15,54 @@ export const experience: Experience[] = [
   {
     role: "Full-Stack Web Developer",
     company: "DEVSY Tech",
+    type: "Full-time · Remote",
     start: "Mar 2024",
     end: "Present",
     achievements: [
-      "Building a comprehensive B2B HR Management System, implementing both frontend and backend components of an integrated HR platform",
-      "Developed a payment gateway intermediary platform bridging users, mobile apps and WooCommerce stores for the Quick-Checkout app",
-      "Shipped the Naspro.ai company website with Next.js and the Clickfix website with Next.js + Strapi",
-      "Built the responsive marketing website for NIIO, an AI customer-support agent platform",
+      "Built the back end (Laravel) and front end (Blade, Bootstrap, React) of a B2B HR management system used by ~20 companies; tested its APIs in Postman and supported QA through Swagger",
+      "Set up CI/CD with GitHub Actions that auto-deploys every push to the main and staging branches, and shipped in Agile/Scrum sprints tracked in Jira",
+      "Configured Ubuntu VPS servers on DigitalOcean with Nginx, Apache and PM2 for the HRMS and the company's Next.js websites",
+      "Building Quick-Checkout (beta): 20+ Laravel REST API endpoints with JWT / Sanctum, webhooks, Saudi National Address lookup and a companion WooCommerce plugin",
+      "Delivered the Naspro.ai, Clickfix, NIIO and Saudico websites with Next.js, TypeScript and Tailwind CSS",
     ],
-    tech: ["Next.js", "Laravel", "Strapi", "WordPress"],
+    tech: ["Laravel", "React", "Next.js", "TypeScript", "Tailwind CSS", "GitHub Actions", "DigitalOcean", "Nginx", "PM2"],
+  },
+  {
+    role: "Front-End Developer",
+    company: "Star Tech",
+    type: "Part-time · Remote",
+    start: "Jun 2026",
+    end: "Jul 2026",
+    achievements: [
+      "Built the public website, admin dashboard and client dashboard of Tamleek, a Saudi fractional real-estate ownership platform",
+      "Integrated the back-end REST APIs with Axios (authentication, e-payments, property listings) and tested endpoints in Apidog",
+      "Shipped via CI/CD to separate dev and production environments in Agile sprints tracked in Jira",
+    ],
+    tech: ["Next.js", "TypeScript", "Tailwind CSS", "Axios", "Apidog"],
   },
   {
     role: "Full-Stack Web Developer",
     company: "Leading Cities Company",
+    type: "Freelance · Remote",
     start: "Oct 2023",
     end: "Apr 2026",
     achievements: [
-      "Developed an artwork marketplace with a multi-role dashboard using Laravel, Bootstrap and jQuery",
-      "Built the Biladmart e-commerce store on Laravel with the Bagisto package",
-      "Delivered a survey-engineering company profile with full-stack JavaScript (NestJS, Next.js)",
+      "Launched Biladmart, an e-commerce store with 700+ products, built with Laravel, Bagisto and MySQL",
+      "Built the Masaheen survey-engineering company website with full-stack JavaScript (NestJS back end, Next.js front end)",
     ],
-    tech: ["Laravel", "Bagisto", "NestJS", "Next.js"],
-  },
-  {
-    role: "Back-End Web Developer",
-    company: "Deepblue Technologies",
-    start: "Dec 2024",
-    end: "Jul 2025",
-    achievements: [
-      "Worked on an attendance tracking system with digital time-clock functionality",
-      "Implemented real-time check-in / check-out recording using the Odoo framework",
-    ],
-    tech: ["Odoo"],
+    tech: ["Laravel", "Bagisto", "MySQL", "NestJS", "Next.js"],
   },
   {
     role: "Back-End Developer",
     company: "Future Code",
     start: "Sep 2023",
     end: "Dec 2023",
-    achievements: ["Developed delivery-system APIs for both the dashboard and the mobile app using Laravel"],
-    tech: ["Laravel", "REST APIs"],
+    achievements: [
+      "Built 30+ Laravel REST API endpoints powering a ride-booking platform's Flutter mobile app and React admin dashboard",
+      "Implemented the core trip flow: drivers send trip notifications, and users accept to ride with them",
+      "Tested the API endpoints in Postman with the mobile and dashboard developers",
+    ],
+    tech: ["Laravel", "REST APIs", "Postman"],
   },
   {
     role: "Full-Stack Web Developer",

@@ -16,6 +16,8 @@ export type Project = {
   /** Logo shown instead of a screenshot (e.g. for private projects), e.g. "/projects/logos/my-app.svg". */
   logo?: string;
   links?: ProjectLink[];
+  /** Label shown instead of "Private / internal project" when there are no links, e.g. "Training project". */
+  status?: string;
   /** Featured projects are shown first; the rest appear under "Show all projects". */
   featured?: boolean;
 };
@@ -28,9 +30,13 @@ export const projects: Project[] = [
     title: "B2B HR Management System",
     category: "SaaS · B2B",
     description:
-      "A comprehensive HR platform integrating human-resource operations, built across both the frontend and backend.",
-    highlights: ["Implemented frontend and backend components of an integrated HR platform"],
-    tech: ["Full-stack", "B2B SaaS"],
+      "A B2B HR platform used by ~20 companies to run their human-resource operations, built across both the back end and the front end.",
+    highlights: [
+      "Laravel back end with a Blade, Bootstrap and React front end",
+      "CI/CD with GitHub Actions: pushes to main and staging deploy automatically",
+      "Hosted on an Ubuntu VPS on DigitalOcean; APIs tested with Postman and Swagger",
+    ],
+    tech: ["Laravel", "Blade", "Bootstrap", "React", "GitHub Actions", "DigitalOcean"],
     image: "/projects/hr-management.webp",
     featured: true,
   },
@@ -38,8 +44,8 @@ export const projects: Project[] = [
     slug: "naspro",
     title: "Naspro.ai — Company Website",
     category: "Corporate",
-    description: "Company website for the team behind the B2B HR management platform.",
-    tech: ["Next.js"],
+    description: "Company website presenting the Naspro product and its modules.",
+    tech: ["Next.js", "TypeScript", "Tailwind CSS"],
     image: "/projects/naspro.webp",
     links: [{ label: "Live site", href: "https://naspro.ai" }],
     featured: true,
@@ -49,7 +55,7 @@ export const projects: Project[] = [
     title: "Clickfix — Company Website",
     category: "Corporate",
     description: "Company website built with Next.js, with all content managed through Strapi.",
-    tech: ["Next.js", "Strapi"],
+    tech: ["Next.js", "TypeScript", "Tailwind CSS", "Strapi"],
     image: "/projects/clickfix-home.webp",
     links: [{ label: "Live site", href: "https://clickfix.me" }],
     featured: true,
@@ -64,7 +70,7 @@ export const projects: Project[] = [
       "Interactive product sections for knowledge-base integrations, real-time data syncing and smart escalation workflows",
       "Showcases agent customization, analytics and enterprise security with a polished UI",
     ],
-    tech: ["Next.js", "React", "Vercel"],
+    tech: ["Next.js", "React", "TypeScript", "Tailwind CSS"],
     image: "/projects/niio.webp",
     links: [{ label: "Live demo", href: "https://niio-website-zeta.vercel.app" }],
     featured: true,
@@ -97,32 +103,36 @@ export const projects: Project[] = [
     category: "Corporate",
     description:
       "Company website for Saudi Constructioneers Ltd, an engineering and construction firm in Saudi Arabia, presenting its projects, expertise, careers and news.",
-    tech: ["Next.js"],
+    tech: ["Next.js", "TypeScript", "Tailwind CSS"],
     image: "/projects/saudico.webp",
     links: [{ label: "Live site", href: "https://saudico-web.vercel.app" }],
     featured: true,
   },
   {
     slug: "tamleek",
-    title: "Tamleek — Partial Real-Estate Ownership",
+    title: "Tamleek — Fractional Real-Estate Ownership",
     category: "Fintech · PropTech",
     description:
-      "A platform that lets users buy shares in listed properties and own a fraction of real estate, end to end.",
-    highlights: ["Authentication and e-payments", "CMS-managed property listings"],
-    tech: ["Next.js", "E-payments", "CMS"],
+      "A platform built for Star Tech that lets users buy shares in listed properties and own a fraction of real estate.",
+    highlights: [
+      "Built the public website, admin dashboard and client dashboard",
+      "REST API integration with Axios: authentication, e-payments and property listings",
+      "Endpoints tested in Apidog; CI/CD to separate dev and production environments",
+    ],
+    tech: ["Next.js", "TypeScript", "Tailwind CSS", "Axios"],
     image: "/projects/tamleek-home.webp",
     links: [{ label: "Live site", href: "https://tamleek.maktab.sa" }],
   },
   {
     slug: "quick-checkout",
-    title: "Quick-Checkout Payment Gateway",
-    category: "Fintech · API",
+    title: "Quick-Checkout (Beta)",
+    category: "E-commerce · API",
     description:
-      "Payment gateway intermediary platform bridging users, mobile apps and WordPress WooCommerce stores to streamline transactions.",
+      "Checkout platform connecting users, mobile apps and WooCommerce stores, in beta ahead of release on the WordPress.org plugin directory.",
     highlights: [
-      "Secure Laravel API with JWT / Sanctum authentication",
-      "Payment processing endpoints and webhook integration",
-      "Custom WordPress plugin (PHP REST API client) for seamless WooCommerce integration",
+      "20+ Laravel REST API endpoints secured with JWT / Sanctum",
+      "Webhooks and third-party API integration for Saudi National Address (short address) lookup",
+      "Custom WordPress plugin (PHP REST API client) for WooCommerce stores",
     ],
     tech: ["Laravel", "JWT", "Sanctum", "Webhooks", "WordPress", "WooCommerce"],
     logo: "/projects/logos/quick-checkout.svg",
@@ -131,8 +141,8 @@ export const projects: Project[] = [
     slug: "biladmart",
     title: "Biladmart — E-commerce Store",
     category: "E-commerce",
-    description: "Full e-commerce website built on Laravel with the Bagisto package.",
-    tech: ["Laravel", "Bagisto"],
+    description: "E-commerce store with 700+ products, built on Laravel with the Bagisto package.",
+    tech: ["Laravel", "Bagisto", "MySQL"],
     image: "/projects/biladmart.webp",
     links: [{ label: "Live site", href: "https://biladmart.com" }],
   },
@@ -140,10 +150,11 @@ export const projects: Project[] = [
     slug: "gate-of-arts",
     title: "Gate of Arts — Artwork Marketplace",
     category: "Marketplace",
-    description: "Website that showcases and sells artworks by artists, with a multi-role dashboard.",
+    description:
+      "Marketplace for selling artworks by artists, with a multi-role dashboard and role-based access control.",
     tech: ["Laravel", "Bootstrap", "jQuery"],
     image: "/projects/gate-of-arts.webp",
-    links: [{ label: "Live site", href: "https://gateofarts.com" }],
+    status: "Training project",
   },
   {
     slug: "masaheen",
@@ -167,15 +178,5 @@ export const projects: Project[] = [
     tech: ["Next.js", "WordPress", "Elementor"],
     image: "/projects/zein-group.webp",
     links: [{ label: "Company site", href: "https://zein-group.in" }],
-  },
-  {
-    slug: "attendance-tracking",
-    title: "Attendance Tracking System",
-    category: "ERP",
-    description:
-      "Database and functionality development to accurately track employee attendance and generate reports.",
-    highlights: ["Digital time clock", "Real-time check-in / check-out recording"],
-    tech: ["Odoo"],
-    logo: "/projects/logos/odoo.png",
   },
 ];

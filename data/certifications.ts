@@ -138,6 +138,4 @@ export const certifications: Certification[] = [
   { title: "Introduction to Backend Development", issuer: "Meta" },
   { title: "Introduction to Frontend Development", issuer: "Meta" },
   { title: "WordPress Developer", issuer: "University of Michigan" },
-  { title: "CCNA — Cisco Certified Network Associate", issuer: "Mega Soft" },
-  { title: "A+ / B+ Computer Maintenance", issuer: "Mega Soft" },
 ];

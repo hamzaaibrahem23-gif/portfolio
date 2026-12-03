@@ -9,11 +9,11 @@ export const education: Education[] = [
   {
     degree: "Master of Web Technologies",
     school: "Syrian Virtual University",
-    period: "In progress",
+    period: "Capstone defense pending",
     location: "Damascus",
   },
   {
-    degree: "Degree in Mechanical Engineering",
+    degree: "Bachelor of Mechanical Engineering",
     school: "Tishreen University",
     period: "2017 – 2021",
     location: "Latakia",

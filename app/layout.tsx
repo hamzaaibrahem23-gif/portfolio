@@ -24,9 +24,9 @@ const inter = Inter({
   subsets: ["latin"],
 });
 
-const title = `${profile.name} — ${profile.title} & ${profile.role}`;
+const title = `${profile.name} — ${profile.title}`;
 const description =
-  "Hamza Ibrahem is a software engineer and full-stack web developer with 4+ years of experience building SaaS, fintech, HR and e-commerce platforms with Laravel, Next.js, NestJS and WordPress.";
+  "Hamza Ibrahem is a full-stack software developer with 4+ years of experience building SaaS, fintech, HR and e-commerce platforms with Laravel, Next.js, React, NestJS and TypeScript.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
@@ -35,19 +35,21 @@ export const metadata: Metadata = {
   applicationName: `${profile.name} Portfolio`,
   keywords: [
     "Hamza Ibrahem",
-    "Software Engineer",
+    "Full-Stack Software Developer",
     "Full-Stack Developer",
-    "Web Developer",
     "Laravel Developer",
     "Next.js Developer",
-    "NestJS",
     "React",
-    "WordPress Developer",
+    "NestJS",
+    "TypeScript",
     "PHP",
+    "REST APIs",
+    "CI/CD",
+    "DigitalOcean",
+    "WordPress Developer",
     "SaaS",
     "Fintech",
     "E-commerce",
-    "Payment Gateway",
     "Syria",
     "Latakia",
     "Remote Developer",

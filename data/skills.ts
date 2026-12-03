@@ -1,36 +1,45 @@
 import type { IconType } from "react-icons";
-import { FaJava } from "react-icons/fa";
 import {
+  SiApache,
+  SiAxios,
   SiBootstrap,
   SiClaude,
   SiCss,
   SiCursor,
-  SiDeepseek,
+  SiDigitalocean,
   SiDocker,
   SiElementor,
-  SiFigma,
   SiGit,
+  SiGithub,
+  SiGithubactions,
   SiGithubcopilot,
-  SiGooglegemini,
+  SiGitlab,
   SiHtml5,
   SiJavascript,
+  SiJira,
   SiJquery,
   SiLaravel,
-  SiLinux,
   SiMysql,
   SiNestjs,
   SiNextdotjs,
-  SiOdoo,
+  SiNginx,
+  SiNodedotjs,
   SiPhp,
+  SiPm2,
   SiPostgresql,
+  SiPostman,
+  SiPython,
   SiReact,
   SiStrapi,
+  SiSwagger,
+  SiTailwindcss,
+  SiTypescript,
+  SiUbuntu,
+  SiVercel,
   SiWoocommerce,
   SiWordpress,
 } from "react-icons/si";
-import { BrainCircuit, Code2, Database, LayoutTemplate, Server, ShoppingCart, Wrench, type LucideIcon } from "lucide-react";
-
-import { TraeIcon } from "@/components/icons/trae-icon";
+import { BrainCircuit, Database, FlaskConical, LayoutTemplate, Server, ShoppingCart, Wrench, type LucideIcon } from "lucide-react";
 
 export type Skill = {
   name: string;
@@ -47,6 +56,7 @@ export type SkillCategory = {
 };
 
 // Add a skill by appending to a category, or add a whole new category object.
+// Skill names must be unique across categories (they key the icon sprite).
 export const skillCategories: SkillCategory[] = [
   {
     title: "Frontend",
@@ -55,11 +65,15 @@ export const skillCategories: SkillCategory[] = [
     skills: [
       { name: "Next.js", icon: SiNextdotjs },
       { name: "React", icon: SiReact },
+      { name: "TypeScript", icon: SiTypescript },
       { name: "JavaScript", icon: SiJavascript },
+      { name: "Tailwind CSS", icon: SiTailwindcss },
       { name: "HTML", icon: SiHtml5 },
       { name: "CSS", icon: SiCss },
-      { name: "jQuery / Ajax", icon: SiJquery },
+      { name: "Blade" },
       { name: "Bootstrap", icon: SiBootstrap },
+      { name: "jQuery / Ajax", icon: SiJquery },
+      { name: "Axios", icon: SiAxios },
     ],
   },
   {
@@ -70,10 +84,11 @@ export const skillCategories: SkillCategory[] = [
       { name: "Laravel", icon: SiLaravel },
       { name: "PHP (OOP)", icon: SiPhp },
       { name: "NestJS", icon: SiNestjs },
-      { name: "Java", icon: FaJava },
-      { name: "Odoo", icon: SiOdoo },
+      { name: "Node.js", icon: SiNodedotjs },
+      { name: "Python", icon: SiPython },
       { name: "REST APIs" },
       { name: "JWT / Sanctum" },
+      { name: "Webhooks" },
     ],
   },
   {
@@ -98,22 +113,34 @@ export const skillCategories: SkillCategory[] = [
     ],
   },
   {
-    title: "DevOps & Tools",
-    description: "Shipping and collaborating",
+    title: "DevOps & Cloud",
+    description: "CI/CD, servers and deployment",
     icon: Wrench,
     skills: [
+      { name: "GitHub Actions", icon: SiGithubactions },
+      { name: "DigitalOcean", icon: SiDigitalocean },
+      { name: "Ubuntu", icon: SiUbuntu },
+      { name: "Nginx", icon: SiNginx },
+      { name: "Apache", icon: SiApache },
+      { name: "PM2", icon: SiPm2 },
+      { name: "Vercel", icon: SiVercel },
       { name: "Git", icon: SiGit },
+      { name: "GitHub", icon: SiGithub },
+      { name: "GitLab", icon: SiGitlab },
       { name: "Docker", icon: SiDocker },
-      { name: "Linux", icon: SiLinux },
-      { name: "Deployment" },
-      { name: "Figma", icon: SiFigma },
     ],
   },
   {
-    title: "Other",
-    description: "Beyond the code editor",
-    icon: Code2,
-    skills: [{ name: "Computer maintenance" }, { name: "Networking (CCNA)" }, { name: "Teamwork" }],
+    title: "API Testing & Teamwork",
+    description: "Testing APIs and shipping in sprints",
+    icon: FlaskConical,
+    skills: [
+      { name: "Postman", icon: SiPostman },
+      { name: "Swagger", icon: SiSwagger },
+      { name: "Apidog" },
+      { name: "Jira", icon: SiJira },
+      { name: "Agile / Scrum" },
+    ],
   },
   {
     title: "AI Tools",
@@ -121,12 +148,9 @@ export const skillCategories: SkillCategory[] = [
     icon: BrainCircuit,
     featured: true,
     skills: [
+      { name: "Claude Code", icon: SiClaude },
       { name: "Cursor AI", icon: SiCursor },
-      { name: "Claude", icon: SiClaude },
-      { name: "TRAE AI", icon: TraeIcon },
-      { name: "DeepSeek", icon: SiDeepseek },
-      { name: "Gemini", icon: SiGooglegemini },
-      { name: "VS Code Copilot", icon: SiGithubcopilot },
+      { name: "GitHub Copilot", icon: SiGithubcopilot },
     ],
   },
 ];

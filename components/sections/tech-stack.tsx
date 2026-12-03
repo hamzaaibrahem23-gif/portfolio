@@ -57,7 +57,9 @@ export function TechStack() {
                     <h3 className="font-heading text-2xl font-semibold text-foreground">{title}</h3>
                     <p className="mt-1 text-sm text-muted">{description}</p>
                   </div>
-                  <ul className="grid flex-1 grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-6">
+                  <ul
+                    className={`grid flex-1 gap-3 ${skills.length <= 3 ? "grid-cols-3" : "grid-cols-2 sm:grid-cols-3 lg:grid-cols-6"}`}
+                  >
                     {skills.map(({ name, icon }) => (
                       <li
                         key={name}

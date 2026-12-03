@@ -17,7 +17,8 @@ function hostOf(href?: string) {
 
 // Screenshot inside a minimal browser window; falls back to the logo, then to a placeholder.
 function ProjectMedia({ project, sizes }: { project: Project; sizes: string }) {
-  const { title, image, logo, links } = project;
+  const { title, image, logo, links, status } = project;
+  const hasLink = !!links?.length;
 
   return (
     <div className="overflow-hidden rounded-xl border border-line bg-elevated shadow-[0_20px_40px_-20px_rgb(0_0_0/0.5)] transition-transform duration-700 ease-out group-hover:-translate-y-1">
@@ -29,8 +30,8 @@ function ProjectMedia({ project, sizes }: { project: Project; sizes: string }) {
           <span className="h-2.5 w-2.5 rounded-full bg-[#28c840]/80" />
         </span>
         <span className="mx-auto flex max-w-[70%] items-center gap-1 truncate rounded-md bg-background/70 px-3 py-0.5 font-mono text-[10px] text-muted">
-          {!links?.length && <Lock className="h-2.5 w-2.5 shrink-0" />}
-          {hostOf(links?.[0]?.href)}
+          {!hasLink && !status && <Lock className="h-2.5 w-2.5 shrink-0" />}
+          {hasLink ? hostOf(links?.[0]?.href) : (status?.toLowerCase() ?? "private project")}
         </span>
       </div>
 
@@ -67,7 +68,7 @@ function ProjectMedia({ project, sizes }: { project: Project; sizes: string }) {
 }
 
 export function ProjectCard({ project, variant = "default" }: ProjectCardProps) {
-  const { title, category, description, highlights, tech, links } = project;
+  const { title, category, description, highlights, tech, links, status } = project;
   const spotlight = variant === "spotlight";
 
   return (
@@ -140,8 +141,8 @@ export function ProjectCard({ project, variant = "default" }: ProjectCardProps) 
             ))
           ) : (
             <span className="inline-flex items-center gap-1.5 rounded-full border border-line px-4 py-2 text-sm text-muted">
-              <Lock className="h-3.5 w-3.5" />
-              Private / internal project
+              {!status && <Lock className="h-3.5 w-3.5" />}
+              {status ?? "Private / internal project"}
             </span>
           )}
         </div>

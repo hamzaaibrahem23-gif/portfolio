@@ -56,7 +56,7 @@ export default async function Image() {
             {profile.title}
           </div>
           <div style={{ display: "flex", fontSize: 28, color: "#a1a1aa", marginTop: 28, lineHeight: 1.4 }}>
-            Laravel · Next.js · NestJS · WordPress
+            SaaS · Fintech · HR · E-commerce
           </div>
         </div>
         <div

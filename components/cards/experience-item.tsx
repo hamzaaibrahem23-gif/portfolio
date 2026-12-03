@@ -19,6 +19,7 @@ export function ExperienceItem({ item }: { item: Experience }) {
           <div>
             <h3 className="font-heading text-lg font-semibold text-foreground">{item.role}</h3>
             <p className="font-medium text-gold">{item.company}</p>
+            {item.type && <p className="mt-0.5 text-xs text-muted">{item.type}</p>}
           </div>
           <span className="inline-flex w-fit items-center gap-1.5 rounded-full border border-line bg-elevated px-3 py-1 text-xs text-secondary">
             <Calendar className="h-3.5 w-3.5" />
